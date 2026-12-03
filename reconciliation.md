@@ -46,12 +46,12 @@ File `expected_reconciliation.csv` cũng được chia theo kỳ tương ứng �
 Việc chia dữ liệu  được thực hiện trên một notebook riêng, vì chia dữ liệu là thao tác phục vụ mô phỏng ban đầu, trong khi đối soát là công việc cần lặp lại mỗi kỳ.
 
 
-[![Data Split](https://img.shields.io/badge/Python-DATA_SPLIT-3776AB?style=for-the-badge&logo=python&logoColor=white)](data_split.ipynb)
+[![Data Split](https://img.shields.io/badge/Python-DATA_SPLIT-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://colab.research.google.com/drive/1R7YucW0onWDn4UCMUflmCpyGfdC0D3qb?usp=sharing)
 
 <br>
 
 ## II. ĐỐI SOÁT DỮ LIỆU
-[![Data Reconciliation](https://img.shields.io/badge/Python-DATA_RECONCILIATION-3776AB?style=for-the-badge&logo=python&logoColor=white)](reconciliation.ipynb)
+[![Data Reconciliation](https://img.shields.io/badge/Python-DATA_RECONCILIATION-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://colab.research.google.com/drive/1UrppW4lSs--vwC1fnrihtBtiRqyZaSlS?usp=sharing)
 
 ### 2.1. Kiểm tra và chuẩn hóa dữ liệu
 
@@ -214,7 +214,7 @@ Notebook đối soát đã được chạy lần lượt trên bốn kỳ dữ l
 Bảng log ghi nhận đủ bốn kỳ. Khi chạy lại notebook sau W4 mà không bổ sung dữ liệu, chương trình trả về thông báo `Không có kỳ đối soát mới`. Tổng số bản ghi lưu trữ khớp với số lượng kỳ vọng, không có dấu hiệu tăng số lượng do xử lý lại.
 
 ### 4.2. Kiểm chứng độ chính xác của kết quả phân loại
-[![Data Validation](https://img.shields.io/badge/Python-DATA_VALIDATION-3776AB?style=for-the-badge&logo=python&logoColor=white)](reconciliation_validation.ipynb)
+[![Data Validation](https://img.shields.io/badge/Python-DATA_VALIDATION-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://colab.research.google.com/drive/1RxxFi-zJVrSul_OO4EA_AgU-x4dXRL-o?usp=sharing)
 
 Việc kiểm chứng được tách thành notebook riêng để không phụ thuộc vào quá trình chạy đối soát định kỳ. Thay vì tính toán lại trạng thái từ dữ liệu giao dịch, notebook đọc trực tiếp kết quả đã lưu trên BigQuery và đối chiếu với các file `expected_reconciliation.csv` của bốn kỳ.
 
